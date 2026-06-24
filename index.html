@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Homie</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<!-- SCENE 1 -->
+<section class="scene active" id="scene1">
+  <h1>Happy Birthday, Homie 🤍</h1>
+  <p>June 28th.</p>
+  <p>Another year older.</p>
+  <p>Still the same person I'd choose to talk to about absolutely nothing.</p>
+  <button onclick="nextScene()">Start</button>
+</section>
+
+<!-- SCENE 2 -->
+<section class="scene" id="scene2">
+  <p class="big">It's funny...</p>
+  <p>How someone can become part of your everyday life</p>
+  <p>without you noticing the exact moment it happened.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<!-- SCENE 3 -->
+<section class="scene" id="scene3">
+  <p>Since 17/01/2021,</p>
+  <p>there have been thousands of conversations,</p>
+  <p>random jokes, late replies, good days, bad days...</p>
+  <p>and memories I never planned on keeping...</p>
+  <p>but somehow did.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<!-- SCENE 4 -->
+<section class="scene" id="scene4">
+  <p>You became one of those people</p>
+  <p>that my brain randomly reminds me of during the day.</p>
+  <p class="fade">"Hey, remember him?"</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<!-- SCENE 5 -->
+<section class="scene" id="scene5">
+  <p>And honestly?</p>
+  <p>Talking to you still feels easy.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<!-- SCENE 6 -->
+<section class="scene" id="scene6">
+  <p class="typing" id="typingText"></p>
+  <button onclick="nextScene(); startCake()">Continue</button>
+</section>
+
+<!-- SCENE 7 -->
+<section class="scene" id="scene7">
+  <h2>A few moments worth keeping 🤍</h2>
+  <div class="gallery">
+    <div class="sketch"></div>
+    <div class="sketch"></div>
+    <div class="sketch"></div>
+    <div class="sketch"></div>
+    <div class="sketch"></div>
+  </div>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<!-- SCENE CAKE -->
+<section class="scene" id="scene8">
+  <h2>Make a wish 🤍</h2>
+
+  <div class="cake">
+    <div class="candle"></div>
+    <div class="flame" id="flame"></div>
+  </div>
+
+  <button onclick="blowCandle()">Blow 🎂</button>
+</section>
+
+<!-- FINAL -->
+<section class="scene" id="final">
+  <h1>Happy Birthday, Homie 🤍</h1>
+  <p>
+    If I could choose one thing for the future...<br><br>
+    I'd choose more time with you.<br>
+    More memories. More laughs.<br>
+    More ordinary days that somehow become special.<br><br>
+    And maybe... just maybe...<br>
+    our next chapter will be even bigger.
+  </p>
+
+  <div class="wish">✨ Your wish is safe now ✨</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
